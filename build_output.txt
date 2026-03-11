@@ -1,0 +1,27 @@
+﻿Running Gradle task 'assembleDebug'...                          
+
+ERROR: JAVA_HOME is not set and no 'java' command could be found in your PATH.
+
+Please set the JAVA_HOME variable in your environment to match the
+location of your Java installation.
+Running Gradle task 'assembleDebug'...                              79ms
+flutter : Gradle task 
+assembleDebug failed 
+with exit code 1
+At line:1 char:1
++ flutter build apk 
+--debug 2>&1 | 
+Out-File -FilePath 
+"d:\Code\flutter\ ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Gradle task a   
+ ss...ith exit code    
+ 1:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
